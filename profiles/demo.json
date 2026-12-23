@@ -1,0 +1,33 @@
+{
+  "schema": 1,
+  "mode": "demo",
+  "title": "AMDL Demo",
+  "origin": "https://demo.amdl.dev",
+  "zone": "amdl.dev",
+  "bucket": "amdl-demo-builds",
+  "upstreamOrigin": "",
+  "repoUrl": "https://github.com/AMDL-Web/apple-music-downloader",
+  "onboarding": "privacy",
+  "channels": ["main", "stable", "rc"],
+  "lowPressure": false,
+  "wrapperUrl": "https://demo.amdl.dev/wrapper",
+  "defaultTheme": "album-glass",
+  "defaultAtmos": "ec3",
+  "wisp": {
+    "enabled": true,
+    "url": "same-origin",
+    "allowedHosts": ["*.apple.com", "s.mzstatic.com"],
+    "allowedOrigins": ["same-origin"]
+  },
+  "seedConfig": {
+    "schema": 1,
+    "config": {
+      "catalog": {
+        "default_storefront": "jp"
+      },
+      "download": {
+        "max_parallel_downloads": 3
+      }
+    }
+  }
+}
